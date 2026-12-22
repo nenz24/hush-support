@@ -1,1 +1,1 @@
-# hush-support
+Support page for Hush: Time Left
